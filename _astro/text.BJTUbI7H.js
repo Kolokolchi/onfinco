@@ -1,0 +1,1 @@
+function e(e,t){let n=Math.abs(Math.trunc(e))%100,r=n%10;return n>10&&n<20?t[2]:r>1&&r<5?t[1]:r===1?t[0]:t[2]}export{e as t};

@@ -1,0 +1,1 @@
+var e=document.querySelector(`.mobile-nav`);e&&(document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.open&&(e.open=!1,e.querySelector(`summary`)?.focus())}),document.addEventListener(`click`,t=>{e.open&&t.target instanceof Node&&!e.contains(t.target)&&(e.open=!1)}),matchMedia(`(min-width: 1120px)`).addEventListener(`change`,t=>{t.matches&&(e.open=!1)}));

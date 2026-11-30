@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`ru-RU`,{maximumFractionDigits:0});function t(t){if(!Number.isFinite(t))throw RangeError(`Amount must be a finite number`);return`${e.format(Math.round(t))} ₽`}new Intl.NumberFormat(`ru-RU`,{maximumFractionDigits:2});export{t};

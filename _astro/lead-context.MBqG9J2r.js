@@ -1,0 +1,1 @@
+function e(e){document.dispatchEvent(new CustomEvent(`lead:context`,{detail:e}))}export{e as t};

@@ -1,0 +1,1 @@
+var e=Number(document.body.dataset.metrika)||0;function t(...t){if(e&&typeof window.ym==`function`)try{window.ym(e,...t)}catch{}}function n(e){t(`reachGoal`,e)}var r=``;t(`getClientID`,e=>{r=String(e??``).slice(0,64)});function i(){return r}document.addEventListener(`click`,e=>{e.target?.closest?.(`a[href^="tel:"]`)&&n(`phone_click`)});export{n,i as t};
